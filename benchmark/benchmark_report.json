@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "kind": "benchmark_report",
+  "run_at": "2026-12-08T11:00:29+00:00",
+  "corpus": "benchmark/manifest.json",
+  "manifest_sha256": "05ecdb422a810a472b2efdb9d67cd65b874db128212c68e6f5780cfcecd2699c",
+  "gate": {
+    "rule": "delta_wer_absolute <= 0.01 per comparable profile",
+    "status": "blocked",
+    "reason": "مجموعه طلایی دارای مجوز/رونوشت تأییدشده در دسترس نیست. Gate دقت BLOCKED است؛ هیچ عددی ساخته نشده. راهنمای تهیه در benchmark/README.md (بخش «تهیه مجموعه طلایی»)."
+  },
+  "per_clip": [],
+  "per_profile": {},
+  "status": "blocked_no_golden_data"
+}

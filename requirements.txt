@@ -1,0 +1,16 @@
+# runtime pins - exact versions installed and tested in this project's venv
+# (see owner/evidence/pip_freeze_raw.txt for the full frozen env)
+streamlit==1.65.0
+faster-whisper==1.2.1
+ctranslate2==4.9.2
+huggingface-hub==2.6.0
+tokenizers==0.23.3
+onnxruntime==1.23.2
+av==17.1.0
+numpy==2.2.6
+pydantic==2.14.4
+pydantic-core==2.50.5
+PyYAML==6.0.4
+tomlkit==0.15.3
+psutil==7.2.2
+tqdm==4.70.1

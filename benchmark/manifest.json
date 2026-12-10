@@ -1,0 +1,18 @@
+{
+  "_comment": "برای اجرای واقعی، هر آیتم را با رسانه دارای مجوز و رونوشت انسانی تأییدشده پر کنید.",
+  "clips": [
+    {
+      "id": "example_placeholder",
+      "path": "assets/placeholder.wav",
+      "license": "<مجوز/اجازه صریح مالک>",
+      "language": "fa",
+      "tags": [
+        "clean-slow"
+      ],
+      "duration_s": null,
+      "sha256": null,
+      "transcript_path": "assets/placeholder.txt",
+      "notes": "این آیتم جای‌نگهدار است و هرگز در گزارش به‌عنوان داده واقعی استفاده نمی‌شود."
+    }
+  ]
+}

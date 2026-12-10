@@ -79,7 +79,7 @@ def _cfg(path: str) -> Config:
 
 
 @st.cache_resource(show_spinner=False)
-def _shared_backend(cfg_obj: Config, model_name: str, revision: str, device: str, compute: str):
+def _shared_backend(_cfg_obj: Config, model_name: str, revision: str, device: str, compute: str):
     """کش مدل در سطح *فرایند*.
 
     Streamlit با هر تعامل/آپلود، اسکریپت را از صفر اجرا می‌کند؛ بدون این کش
@@ -89,7 +89,7 @@ def _shared_backend(cfg_obj: Config, model_name: str, revision: str, device: str
     from core.backends import get_backend
 
     model_cfg = {"name": model_name, "revision": revision, "backend": "faster-whisper"}
-    return get_backend(cfg_obj, model_cfg)
+    return get_backend(_cfg_obj, model_cfg)
 
 
 def _backend_for(cfg_obj: Config, model_cfg: dict):
